@@ -1,0 +1,52 @@
+[
+{
+"code": "group_rank(ts_rank(ts_backfill(fnd67_y_pred_prob_4, 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "-group_rank(ts_rank(ts_backfill(fnd67_y_pred_prob_0, 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), industry) - group_rank(ts_backfill(fnd67_y_pred_prob_0, 60), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(fnd67_predict_label, 60), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(fnd67_ihh, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "-group_rank(ts_rank(ts_backfill(fnd67_ihh, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(fnd67_coverage_days, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_backfill(fnd67_y_pred_prob_3, 60), industry) + group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), subindustry) - group_rank(ts_backfill(fnd67_y_pred_prob_0, 60), subindustry)",
+"neut": "SUBINDUSTRY",
+"decay": 15
+},
+{
+"code": "signed_power(group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), sector) - group_rank(ts_backfill(fnd67_y_pred_prob_0, 60), sector), 2.0)",
+"neut": "SECTOR",
+"decay": 12
+}
+]

@@ -1,0 +1,52 @@
+[
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), subindustry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), subindustry)",
+"neut": "SUBINDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(directional_accuracy_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(forecast_accuracy_advantage_percent), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(forecasted_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) - group_rank(ts_backfill(vec_avg(miss_precision_rate), 60), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(prior_beat_count), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), sector) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), sector)",
+"neut": "SECTOR",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 8
+}
+]

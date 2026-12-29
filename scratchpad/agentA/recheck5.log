@@ -1,0 +1,3 @@
+{"id": "XgVrv2ma", "prod_corr": 0.7662, "self_corr": null, "qualifies": false, "sharpe": 1.58, "fitness": 1.13, "neutralization": "SECTOR", "decay": 7, "datasets_used": ["analyst_revision_horizons", "expected_move"]}
+{"id": "pwxXMmJX", "prod_corr": null, "self_corr": null, "qualifies": false, "sharpe": 1.58, "fitness": 1.09, "neutralization": "SECTOR", "decay": 7, "datasets_used": ["analyst_revision_horizons", "expected_move"]}
+{"id": "rK93NYQd", "prod_corr": null, "self_corr": null, "qualifies": false, "sharpe": 1.46, "fitness": 1.09, "neutralization": "SECTOR", "decay": 7, "datasets_used": ["analyst_revision_horizons", "option_horizon_decomp"]}

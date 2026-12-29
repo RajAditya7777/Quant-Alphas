@@ -1,0 +1,2 @@
+{"id": "2r90Ng7w", "prod_corr": 0.7769, "self_corr": 0.3585, "qualifies": false, "sharpe": 1.9, "fitness": 1.47, "neutralization": "SECTOR", "decay": 8, "datasets_used": ["biasfree_analyst", "chart_cnn_alpha", "pv1"]}
+ERR A1eWwZ8W ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

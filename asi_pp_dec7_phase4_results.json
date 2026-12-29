@@ -1,0 +1,828 @@
+{
+  "total_sims": 50,
+  "passers": [],
+  "all": [
+    {
+      "id": "6XZ3XZmE",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_lmt_close_eq_score, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 2.0,
+      "fitness": 1.16,
+      "turnover": 0.186,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "GrXYrX1x",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_lmt_close_eq_score, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.8,
+      "fitness": 0.96,
+      "turnover": 0.2067,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "rK9EK9YE",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_lmt_close_eq_score, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.97,
+      "fitness": 1.15,
+      "turnover": 0.184,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "leEkeEdA",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_lmt_close_eq_score, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.81,
+      "fitness": 0.98,
+      "turnover": 0.2047,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "xAV9AV6g",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_hc_eq_hedge, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.47,
+      "fitness": 0.89,
+      "turnover": 0.0945,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "3q13q1bX",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_hc_eq_hedge, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.44,
+      "fitness": 0.84,
+      "turnover": 0.1304,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "blJVlJZZ",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_hc_eq_hedge, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.36,
+      "fitness": 0.81,
+      "turnover": 0.0916,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "88V78V9v",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_hc_eq_hedge, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.39,
+      "fitness": 0.81,
+      "turnover": 0.1277,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "mLdJLdM2",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_eq_medium, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.52,
+      "fitness": 0.96,
+      "turnover": 0.0983,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "omRAmRM6",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_eq_medium, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.44,
+      "fitness": 0.85,
+      "turnover": 0.132,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "zqgQKoxG",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_rank(imb5_score, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 2.01,
+      "fitness": 1.33,
+      "turnover": 0.1115,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "9q8bZ6nK",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_rank(imb5_score, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 2.01,
+      "fitness": 1.35,
+      "turnover": 0.1091,
+      "ops": 5,
+      "fails": [
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "MPdqM8r6",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_zscore(imb5_score, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.83,
+      "fitness": 1.08,
+      "turnover": 0.1493,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "ZYgqPlOj",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_zscore(imb5_score, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.83,
+      "fitness": 1.1,
+      "turnover": 0.1466,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "j2oWzwqk",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_delta(imb5_score, 10), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.61,
+      "fitness": 0.88,
+      "turnover": 0.158,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "omRA891n",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_delta(imb5_score, 10), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.61,
+      "fitness": 0.89,
+      "turnover": 0.1554,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "0mx9OKb2",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_rank(imb5_mktcap, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 0.71,
+      "fitness": 0.35,
+      "turnover": 0.1002,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "omRA89mn",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_rank(imb5_mktcap, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 0.75,
+      "fitness": 0.4,
+      "turnover": 0.0966,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "P0xqQX0K",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_zscore(imb5_mktcap, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 0.46,
+      "fitness": 0.17,
+      "turnover": 0.1479,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "qMOv9m9v",
+      "dataset": "imbalance5",
+      "expr": "trade_when(rank(adv20) > 0.35, group_rank(ts_zscore(imb5_mktcap, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 0.53,
+      "fitness": 0.22,
+      "turnover": 0.1444,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "88V75jqv",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_eq_medium, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.48,
+      "fitness": 0.94,
+      "turnover": 0.0954,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "npmYxd0x",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_eq_medium, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.38,
+      "fitness": 0.82,
+      "turnover": 0.1292,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "RR9qjbXd",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_hc_eq_seasonality, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.32,
+      "fitness": 0.78,
+      "turnover": 0.0962,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "VkZq1anb",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_hc_eq_seasonality, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.11,
+      "fitness": 0.56,
+      "turnover": 0.1332,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "XgVPmbXX",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_hc_eq_seasonality, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.31,
+      "fitness": 0.78,
+      "turnover": 0.0929,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "xAV9O3Xl",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_hc_eq_seasonality, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.13,
+      "fitness": 0.59,
+      "turnover": 0.1304,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "2r9Q8wqJ",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_eq_hedge, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.42,
+      "fitness": 0.86,
+      "turnover": 0.1004,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "RR9qjbZg",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_eq_hedge, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.41,
+      "fitness": 0.82,
+      "turnover": 0.1318,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "N1Lqxaqp",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(mdl250_eq_hedge, 60), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.3,
+      "fitness": 0.77,
+      "turnover": 0.0974,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "RR9qjbqg",
+      "dataset": "model250",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_zscore(mdl250_eq_hedge, 20), sector), -1)",
+      "decay": 6,
+      "sharpe": 1.31,
+      "fitness": 0.76,
+      "turnover": 0.1286,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "E5NY10oP",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(anl14_all_high_eps_fy1, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.88,
+      "fitness": 1.4,
+      "turnover": 0.0427,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "JjoYq00n",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_delta(anl14_all_high_eps_fy1, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.74,
+      "fitness": 1.31,
+      "turnover": 0.0556,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "E5NY100P",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(anl14_all_mean_eps_fy1, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 2.04,
+      "fitness": 1.57,
+      "turnover": 0.0544,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "N1Lq0Wqp",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_delta(anl14_all_mean_eps_fy1, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.8,
+      "fitness": 1.34,
+      "turnover": 0.0588,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "RR9qMZqg",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(anl14_all_median_eps_fy1, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 2.03,
+      "fitness": 1.57,
+      "turnover": 0.0509,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "e7Ngm8K6",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_delta(anl14_all_median_eps_fy1, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.72,
+      "fitness": 1.25,
+      "turnover": 0.0591,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "LLEqWbXe",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(anl14_all_low_eps_fy1, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.89,
+      "fitness": 1.42,
+      "turnover": 0.0426,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "6XZ37Pqp",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_delta(anl14_all_low_eps_fy1, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.66,
+      "fitness": 1.23,
+      "turnover": 0.0557,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "qMOv8kmK",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(anl14_all_high_eps_fy2, 60), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.81,
+      "fitness": 1.37,
+      "turnover": 0.0431,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "9q8bYPAV",
+      "dataset": "analyst14",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_delta(anl14_all_high_eps_fy2, 20), industry), -1)",
+      "decay": 6,
+      "sharpe": 1.63,
+      "fitness": 1.24,
+      "turnover": 0.0564,
+      "ops": 5,
+      "fails": [
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "VkZqVGP5",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(fnd17_1_reptoprcexrate, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": -0.22,
+      "fitness": -0.05,
+      "turnover": 0.0438,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_INVESTABILITY_CONSTRAINED_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "wp3OqaE6",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, -group_rank(ts_rank(fnd17_1_reptoprcexrate, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": 0.22,
+      "fitness": 0.05,
+      "turnover": 0.0438,
+      "ops": 6,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "1YO1epzW",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(fnd17_2anrhsfcq, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": 0.16,
+      "fitness": 0.03,
+      "turnover": 0.0334,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "kqvbdPPl",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, -group_rank(ts_rank(fnd17_2anrhsfcq, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": -0.16,
+      "fitness": -0.03,
+      "turnover": 0.0334,
+      "ops": 6,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_INVESTABILITY_CONSTRAINED_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "1YO1eppW",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(fnd17_2anrhsfcfq, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": 1.01,
+      "fitness": 0.43,
+      "turnover": 0.0313,
+      "ops": 5,
+      "fails": [],
+      "strict_pass": false
+    },
+    {
+      "id": "88V7bplo",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, -group_rank(ts_rank(fnd17_2anrhsfcfq, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": -1.01,
+      "fitness": -0.43,
+      "turnover": 0.0313,
+      "ops": 6,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_INVESTABILITY_CONSTRAINED_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "wp3Oqajl",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(fnd17_1_usdtorepexrate, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": 0.38,
+      "fitness": 0.12,
+      "turnover": 0.0818,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "xAV9qNjp",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, -group_rank(ts_rank(fnd17_1_usdtorepexrate, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": -0.38,
+      "fitness": -0.12,
+      "turnover": 0.0818,
+      "ops": 6,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_INVESTABILITY_CONSTRAINED_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "0mx9qpRk",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, group_rank(ts_rank(fnd17_2_reptoprcexrate, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": -0.22,
+      "fitness": -0.05,
+      "turnover": 0.0438,
+      "ops": 5,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "LOW_SUB_UNIVERSE_SHARPE",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE",
+        "LOW_INVESTABILITY_CONSTRAINED_SHARPE",
+        "LOW_ROBUST_UNIVERSE_SHARPE.WITH_RATIO",
+        "LOW_ROBUST_UNIVERSE_RETURNS"
+      ],
+      "strict_pass": false
+    },
+    {
+      "id": "j2oWv63j",
+      "dataset": "fundamental17",
+      "expr": "trade_when(rank(adv20) > 0.40, -group_rank(ts_rank(fnd17_2_reptoprcexrate, 120), industry), -1)",
+      "decay": 8,
+      "sharpe": 0.22,
+      "fitness": 0.05,
+      "turnover": 0.0438,
+      "ops": 6,
+      "fails": [
+        "LOW_SHARPE",
+        "LOW_FITNESS",
+        "IS_LADDER_SHARPE",
+        "LOW_ASI_JPN_SHARPE"
+      ],
+      "strict_pass": false
+    }
+  ]
+}

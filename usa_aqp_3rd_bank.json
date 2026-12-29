@@ -1,0 +1,72 @@
+[
+  {
+    "batch": "3B",
+    "label": "3B_opt_yoy_ind",
+    "id": "6XZV8KAE",
+    "sharpe": 1.96,
+    "fitness": 1.64,
+    "turnover": 0.1201,
+    "ops": 6,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + group_rank(ts_rank(vec_avg(analyst_yoy_change_percent), 252), industry)"
+  },
+  {
+    "batch": "3A",
+    "label": "3A_opt_arh_cnn_sub",
+    "id": "xAV86b6n",
+    "sharpe": 1.9,
+    "fitness": 1.24,
+    "turnover": 0.1089,
+    "ops": 6,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63) + ts_rank(actual_earnings_last_quarter_medium_term, 252) + ts_rank(img_feat1_pca6_us_day1, 63), subindustry)"
+  },
+  {
+    "batch": "3B",
+    "label": "3B_opt_kpi_w25_ind",
+    "id": "YP8KrMMM",
+    "sharpe": 1.86,
+    "fitness": 1.56,
+    "turnover": 0.1243,
+    "ops": 8,
+    "code": "0.25 * group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + 0.75 * group_rank(ts_rank(vec_avg(beat_precision_rate), 252), industry)"
+  },
+  {
+    "batch": "3B",
+    "label": "3B_opt_kpi_sp_sub",
+    "id": "blJZkOOK",
+    "sharpe": 1.84,
+    "fitness": 1.28,
+    "turnover": 0.1457,
+    "ops": 8,
+    "code": "signed_power(group_rank(ts_rank(atm_call_option_delta_value, 63), subindustry) + group_rank(ts_rank(vec_avg(beat_precision_rate), 252), subindustry) - 1.0, 2.0)"
+  },
+  {
+    "batch": "3A",
+    "label": "3A_opt_arh_cnn_sec",
+    "id": "VkZj9090",
+    "sharpe": 1.8,
+    "fitness": 1.35,
+    "turnover": 0.0949,
+    "ops": 6,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63) + ts_rank(actual_earnings_last_quarter_medium_term, 252) + ts_rank(img_feat1_pca6_us_day1, 63), sector)"
+  },
+  {
+    "batch": "3B",
+    "label": "3B_opt_arh_mkt_sp",
+    "id": "zqg6MbrV",
+    "sharpe": 1.8,
+    "fitness": 1.62,
+    "turnover": 0.1022,
+    "ops": 7,
+    "code": "signed_power(group_rank(ts_rank(atm_call_option_delta_value, 63), sector) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 252), sector) - 1.0, 2.0)"
+  },
+  {
+    "batch": "3A",
+    "label": "3A_opt_arh_sp_sub",
+    "id": "QPOkJKJr",
+    "sharpe": 1.69,
+    "fitness": 1.18,
+    "turnover": 0.1187,
+    "ops": 7,
+    "code": "signed_power(group_rank(ts_rank(atm_call_option_delta_value, 63), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 252), subindustry) - 1.0, 2.0)"
+  }
+]

@@ -1,0 +1,52 @@
+[
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_put_volatility_30d_medium_term, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(gaussian_move_percent_3, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(forecast_accuracy_advantage_percent), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(forecasted_yoy_change_percent), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(directional_accuracy_rate), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(ts_backfill(predicted_earnings_related_price_move, 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(ts_backfill(earnings_volatility_risk_premium, 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(ts_backfill(vec_avg(consensus_mape_percent), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(beat_precision_rate), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+}
+]

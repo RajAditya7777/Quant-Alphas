@@ -1,0 +1,358 @@
+[
+ {
+  "id": "blJkrznK",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 25,
+  "sharpe": 1.52,
+  "fitness": 1.06,
+  "turnover": 0.0716,
+  "ops": 5,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "wp3m2GAp",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 20,
+  "sharpe": 1.61,
+  "fitness": 1.28,
+  "turnover": 0.0931,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "pwxXMGeo",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "INDUSTRY",
+  "decay": 20,
+  "sharpe": 1.6,
+  "fitness": 1.31,
+  "turnover": 0.0913,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "VkZ9mzbb",
+  "code": "group_rank(ts_rank(ts_backfill(raw_trend_indicator_2, 60), 252), industry) + group_rank(ts_backfill(mdl144_score, 60), industry)",
+  "neutralization": "INDUSTRY",
+  "decay": 12,
+  "sharpe": 1.32,
+  "fitness": 1.06,
+  "turnover": 0.0812,
+  "ops": 6,
+  "datasets_used": [
+   "price_signal_dl",
+   "model144"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "zqgM2G7R",
+  "code": "group_rank(ts_rank(ts_backfill(raw_trend_indicator_2, 60), 252), industry) + group_rank(ts_backfill(mdl144_score, 60), industry)",
+  "neutralization": "INDUSTRY",
+  "decay": 15,
+  "sharpe": 1.33,
+  "fitness": 1.07,
+  "turnover": 0.0741,
+  "ops": 6,
+  "datasets_used": [
+   "price_signal_dl",
+   "model144"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "E5N7Md61",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 252), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 20,
+  "sharpe": 1.66,
+  "fitness": 1.34,
+  "turnover": 0.0932,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "vRZqbQ1z",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 252), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 25,
+  "sharpe": 1.68,
+  "fitness": 1.37,
+  "turnover": 0.0837,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "rK93wxRj",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 120), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "INDUSTRY",
+  "decay": 20,
+  "sharpe": 1.59,
+  "fitness": 1.29,
+  "turnover": 0.0914,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "P0xWbVox",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SECTOR",
+  "decay": 20,
+  "sharpe": 1.54,
+  "fitness": 1.28,
+  "turnover": 0.0901,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "N1LwGZNE",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 15,
+  "sharpe": 1.57,
+  "fitness": 1.22,
+  "turnover": 0.1048,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "GrXaNRmP",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 25,
+  "sharpe": 1.63,
+  "fitness": 1.32,
+  "turnover": 0.0836,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "E5N7MdQr",
+  "code": "group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 20,
+  "sharpe": 1.42,
+  "fitness": 1.08,
+  "turnover": 0.0708,
+  "ops": 5,
+  "datasets_used": [
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "1YO9RMWz",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) + group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 20,
+  "sharpe": 1.62,
+  "fitness": 1.29,
+  "turnover": 0.087,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "gJXA52ae",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry) + group_rank(ts_backfill(mdl144_score, 60), subindustry)",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 20,
+  "sharpe": 1.46,
+  "fitness": 1.08,
+  "turnover": 0.0654,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ },
+ {
+  "id": "e7NpPjaE",
+  "code": "group_rank(ts_mean(volume_activity_ratio, 5), subindustry) * (group_rank(ts_backfill(mdl144_score, 60), subindustry) + group_rank(ts_rank(raw_trend_indicator_2, 252), subindustry))",
+  "neutralization": "SUBINDUSTRY",
+  "decay": 20,
+  "sharpe": 1.7,
+  "fitness": 1.3,
+  "turnover": 0.1065,
+  "ops": 8,
+  "datasets_used": [
+   "pv_tech_indicators",
+   "model144",
+   "price_signal_dl"
+  ],
+  "prod_corr": null,
+  "self_corr": null,
+  "qualifies": false,
+  "checks": {
+   "PROD_CORRELATION": [
+    "TIMEOUT",
+    null
+   ]
+  }
+ }
+]

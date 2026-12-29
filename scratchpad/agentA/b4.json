@@ -1,0 +1,12 @@
+[
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(atm_put_volatility_30d_medium_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(gaussian_move_percent_3, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(atm_call_option_delta_value_2, 126), industry) - group_rank(ts_rank(atm_call_volatility_30d_medium_term_2, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(downward_lognorm_move_percent_7, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(atm_call_option_price_sensitivity_3, 126), industry) - group_rank(ts_rank(atm_put_volatility_30d_medium_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), industry) + group_rank(ts_rank(img30d_return_quintile_prob4_zackbatch, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry) + group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(atm_call_option_volatility_level_1, 252), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), subindustry)","neut":"SUBINDUSTRY","decay":12}
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "batch": "G2",
+    "label": "G2_opt_arh_ind",
+    "id": "N1Lwponw",
+    "sharpe": 1.86,
+    "fitness": 1.37,
+    "turnover": 0.1072,
+    "ops": 5,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), industry)"
+  },
+  {
+    "batch": "G2",
+    "label": "G2_opt_kpi_ind",
+    "id": "O0RYpvod",
+    "sharpe": 1.81,
+    "fitness": 1.47,
+    "turnover": 0.1248,
+    "ops": 7,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + group_rank(ts_rank(ts_backfill(vec_avg(beat_precision_rate), 60), 126), industry)"
+  },
+  {
+    "batch": "G1",
+    "label": "G1_bf_cnn_ind",
+    "id": "3q1b7rOz",
+    "sharpe": 1.8,
+    "fitness": 1.16,
+    "turnover": 0.1276,
+    "ops": 7,
+    "code": "group_rank(ts_rank(ts_delta(avg_first_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(img_feat1_pca6_us_day1, 63), industry)"
+  },
+  {
+    "batch": "G1",
+    "label": "G1_bf_cnn_sub",
+    "id": "2r907z2Y",
+    "sharpe": 1.79,
+    "fitness": 1.04,
+    "turnover": 0.1376,
+    "ops": 7,
+    "code": "group_rank(ts_rank(ts_delta(avg_first_biasfree_price_target_estimate, 63) / close, 126), subindustry) + group_rank(ts_rank(img_feat1_pca6_us_day1, 63), subindustry)"
+  },
+  {
+    "batch": "G1",
+    "label": "G1_bf_esm_ind",
+    "id": "A1eWwZ8W",
+    "sharpe": 1.73,
+    "fitness": 1.17,
+    "turnover": 0.0874,
+    "ops": 7,
+    "code": "group_rank(ts_rank(ts_delta(avg_first_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(overall_sentiment_score, 126), industry)"
+  },
+  {
+    "batch": "G1",
+    "label": "G1_bf_esm_sub",
+    "id": "leEqVOY5",
+    "sharpe": 1.66,
+    "fitness": 1.01,
+    "turnover": 0.0955,
+    "ops": 7,
+    "code": "group_rank(ts_rank(ts_delta(avg_first_biasfree_price_target_estimate, 63) / close, 126), subindustry) + group_rank(ts_rank(overall_sentiment_score, 126), subindustry)"
+  },
+  {
+    "batch": "G2",
+    "label": "G2_opt_cnn_ind",
+    "id": "9q8vwQax",
+    "sharpe": 1.64,
+    "fitness": 1.01,
+    "turnover": 0.1553,
+    "ops": 5,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + group_rank(ts_rank(img_feat1_pca6_us_day1, 63), industry)"
+  },
+  {
+    "batch": "G2",
+    "label": "G2_opt_a82_ind",
+    "id": "akeYd3NW",
+    "sharpe": 1.59,
+    "fitness": 1.08,
+    "turnover": 0.1312,
+    "ops": 5,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + group_rank(ts_rank(anl82_delta_ebtq_q1_predict, 63), industry)"
+  }
+]

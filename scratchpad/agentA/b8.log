@@ -1,0 +1,11 @@
+SIM QPOJOzRQ INDUSTRY 10 1.31 0.8 0.0941 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 63), industry) + group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 126), industry)
+SIM 58rbr5KX INDUSTRY 6 1.22 0.73 0.1018 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 252), industry)
+SIM kqv7vGwl INDUSTRY 10 1.35 0.86 0.1123 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_zscore(atm_call_volatility_30d_medium_term_2, 126), industry)
+SIM qMO1OGaP INDUSTRY 10 1.4 0.89 0.0887 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry) + group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 126), industry)
+SIM LLEjEzv9 INDUSTRY 10 1.35 0.85 0.1159 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry) + group_rank(ts_rank(atm_call_volatility_30d_medium_term_2, 126), industry)
+SIM 58rbr5mX INDUSTRY 10 1.2 0.74 0.0956 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry) + group_rank(ts_rank(gaussian_move_percent_3, 126), industry)
+SIM 2r9096YZ INDUSTRY 10 1.24 0.88 0.0466 7 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(forecasted_yoy_change_percent), 60), 126), industry)
+SIM 9q8v8Mnx INDUSTRY 10 1.27 0.81 0.0857 5 [] fail | group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry) + group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 126), industry)
+SIM 9q8v8Mne INDUSTRY 10 1.4 0.9 0.1148 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_put_volatility_1080d_short_term, 126), industry)
+SIM 0mxlxg1k INDUSTRY 10 1.38 0.87 0.0903 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(gaussian_move_percent_365, 126), industry)
+DONE 10 sims 0 passed

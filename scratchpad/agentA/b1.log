@@ -1,0 +1,11 @@
+SIM pwxX5KXx INDUSTRY 10 1.66 1.21 0.1097 5 [] PASS | group_rank(ts_rank(atm_call_option_delta_value_2, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 252), industry)
+SIM d5YX1RVX INDUSTRY 10 1.1 0.72 0.0927 5 [] fail | group_rank(ts_zscore(atm_call_option_gamma_value, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), industry)
+SIM omRpWg5v SUBINDUSTRY 10 1.42 0.86 0.1128 5 [] fail | group_rank(ts_rank(atm_delta_median_value, 126), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), subindustry)
+SIM ZYg5AK30 INDUSTRY 10 1.65 1.04 0.1181 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(img30d_return_quintile_prob4_zackbatch, 63), industry)
+SIM 58rbgk05 INDUSTRY 10 1.02 0.58 0.0572 7 [] fail | group_rank(ts_rank(ts_delta(mean_bias_adjusted_price_target, 63) / close, 252), industry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), industry)
+SIM 2r90mNbb SUBINDUSTRY 10 1.09 0.65 0.0561 7 [] fail | group_rank(ts_rank(ts_backfill(vec_avg(beat_precision_rate), 60), 126), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), subindustry)
+SIM E5N7ReXr INDUSTRY 12 1.58 1.04 0.1674 7 [] PASS | group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry) + group_rank(ts_zscore(prob_label2_10day_3quantile, 21), industry)
+SIM 1YO9ZzQz INDUSTRY 10 1.26 0.9 0.0464 7 [] fail | group_rank(ts_rank(ts_backfill(vec_avg(forecasted_yoy_change_percent), 60), 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), industry)
+SIM P0xWgOdx INDUSTRY 10 1.65 1.19 0.1033 5 [] PASS | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry)
+SIM pwxX5KOq SECTOR 6 1.52 1.14 0.0779 6 [] PASS | ts_decay_linear(group_rank(ts_zscore(atm_call_option_delta_value, 126), sector) + group_rank(ts_zscore(actual_earnings_last_quarter_medium_term, 252), sector), 5)
+{"id": "ZYg5AK30", "prod_corr": null, "self_corr": 0.4016, "qualifies": false, "sharpe": 1.65, "fitness": 1.04, "neutralization": "INDUSTRY", "decay": 10, "datasets_used": ["biasfree_analyst", "chart_cnn_alpha", "pv1"]}

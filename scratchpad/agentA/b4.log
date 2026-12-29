@@ -1,0 +1,12 @@
+SIM N1LwP0Wo INDUSTRY 10 0.66 0.27 0.1438 5 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(atm_put_volatility_30d_medium_term, 126), industry)
+SIM A1eWx9Jl INDUSTRY 10 0.22 0.07 0.1036 5 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(gaussian_move_percent_3, 126), industry)
+SIM ZYg5a6w1 INDUSTRY 10 0.44 0.13 0.2079 5 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | group_rank(ts_rank(atm_call_option_delta_value_2, 126), industry) - group_rank(ts_rank(atm_call_volatility_30d_medium_term_2, 126), industry)
+SIM e7Npamgp INDUSTRY 10 0.83 0.38 0.1177 5 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts_rank(downward_lognorm_move_percent_7, 126), industry)
+SIM blJkaXVN INDUSTRY 10 1.35 0.88 0.0406 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)
+SIM A1eWx9Yl INDUSTRY 10 0.84 0.34 0.2156 5 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | group_rank(ts_rank(atm_call_option_price_sensitivity_3, 126), industry) - group_rank(ts_rank(atm_put_volatility_30d_medium_term, 126), industry)
+SIM 9q8vlYbd INDUSTRY 10 1.11 0.62 0.0983 5 [] fail | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), industry) + group_rank(ts_rank(img30d_return_quintile_prob4_zackbatch, 126), industry)
+SIM RR93eMqg INDUSTRY 10 1.49 1.1 0.1044 5 [] PASS | group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry) + group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)
+SIM 3q1b0wxZ INDUSTRY 10 1.68 1.19 0.062 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+SIM e7NpamKd SUBINDUSTRY 12 1.37 0.83 0.0918 5 [] fail | group_rank(ts_rank(atm_call_option_volatility_level_1, 252), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), subindustry)
+PASSED RR93eMqg 3q1b0wxZ
+DONE 10 sims 2 passed

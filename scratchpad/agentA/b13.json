@@ -1,0 +1,52 @@
+[
+{
+"code": "group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_rank(atm_put_volatility_1080d_short_term, 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(atm_call_volatility_1080d_long_term_2 - atm_call_volatility_30d_medium_term_2, industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "-group_rank(atm_put_volatility_30d_medium_term - atm_call_volatility_30d_medium_term_2, industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "-group_rank(ts_rank(atm_put_volatility_30d_medium_term - atm_call_volatility_30d_medium_term_2, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(atm_call_volatility_720d_long_term_2, 252), industry) + group_rank(ts_rank(atm_put_volatility_1080d_short_term, 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "-group_rank(ts_delta(atm_put_volatility_30d_medium_term, 21), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "-group_rank(ts_rank(atm_put_volatility_60d_medium_term_2 / atm_call_volatility_180d_medium_term_2, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(atm_call_volatility_1080d_long_term_2 - atm_call_volatility_30d_medium_term_2, subindustry)",
+"neut": "SUBINDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_zscore(atm_call_volatility_1080d_long_term_2 - atm_call_volatility_30d_medium_term_2, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+}
+]

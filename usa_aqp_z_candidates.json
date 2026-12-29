@@ -1,0 +1,32 @@
+[
+  {
+    "batch": "Z1",
+    "label": "Z1_yoy_dl20_d6",
+    "id": "xAV6kkmn",
+    "sharpe": 1.93,
+    "fitness": 1.11,
+    "turnover": 0.2485,
+    "ops": 7,
+    "code": "group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 126), industry) + group_rank(ts_zscore(probability_label2_3quantile_20day_ohlcv, 21), industry)"
+  },
+  {
+    "batch": "Z1",
+    "label": "Z1_yoy_dl20_sub",
+    "id": "2r90LLZx",
+    "sharpe": 1.88,
+    "fitness": 1.09,
+    "turnover": 0.1976,
+    "ops": 7,
+    "code": "group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 126), subindustry) + group_rank(ts_zscore(probability_label2_3quantile_20day_ohlcv, 21), subindustry)"
+  },
+  {
+    "batch": "Z2",
+    "label": "Z2_arh_dl20_ind",
+    "id": "gJXAMZKJ",
+    "sharpe": 1.73,
+    "fitness": 1.07,
+    "turnover": 0.1481,
+    "ops": 5,
+    "code": "group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), industry) + group_rank(ts_zscore(probability_label2_3quantile_20day_ohlcv, 21), industry)"
+  }
+]

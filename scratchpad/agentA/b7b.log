@@ -1,0 +1,11 @@
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts
+SIMERR Operator group_rank does not support event inputs. <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages> | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(pr
+SIMERR Operator group_rank does not support event inputs. <linkToCommonErrorMessages>Learn more</linkToCommonErrorMessages> | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ea
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) - group_rank(ts
+SIMERR CANCELLED | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts
+SIMERR CANCELLED | group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)
+DONE 10 sims 0 passed

@@ -1,0 +1,12 @@
+SIM vRZqYvnw INDUSTRY 10 1.64 1.24 0.0644 9 [] fail | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(beat_precision_rate), 60), 126), industry)
+SIM E5N7me0r INDUSTRY 10 1.39 1.04 0.103 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(atm_call_option_price_sensitivity_3, 126), industry)
+SIM 9q8vG7Pr SUBINDUSTRY 12 1.52 0.96 0.0583 7 [] fail | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 252), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), subindustry)
+SIM VkZ9M3w0 INDUSTRY 10 1.07 0.62 0.0628 7 [] fail | group_rank(ts_rank(ts_delta(mean_bias_adjusted_price_target, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+SIM 0mxlGMk6 INDUSTRY 10 1.55 1.05 0.1039 5 [] PASS | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_delta_third_quartile, 126), industry)
+SIM leEqg36n INDUSTRY 10 1.63 1.17 0.099 5 [] PASS | group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_call_option_volatility_estimate, 126), industry)
+SIM pwxXWKoq INDUSTRY 10 1.56 1.02 0.0775 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(likelihood_of_neutral_tone, 126), industry)
+SIM akeYREMv INDUSTRY 4 1.65 1.16 0.0573 8 [] PASS | ts_decay_linear(group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry), 10)
+SIM rK930PEj MARKET 10 0.89 0.54 0.0767 7 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'IS_LADDER_SHARPE'] fail | rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126)) + rank(ts_rank(actual_earnings_last_quarter_long_term, 126))
+SIM Wj3qYVno SUBINDUSTRY 10 1.58 1.02 0.0661 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+PASSED E5N7me0r 0mxlGMk6 leEqg36n pwxXWKoq akeYREMv Wj3qYVno
+DONE 10 sims 6 passed

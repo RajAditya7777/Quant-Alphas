@@ -1,0 +1,52 @@
+[
+{
+"code": "group_rank(ts_rank(ts_backfill(mdl257_similarity10q, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(mdl257_score, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(mdl257_sentiment_ml, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(mdl257_lm_nnc, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(mdl257_similarity10k, 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_backfill(mdl257_similarity10q, 60), subindustry) + group_rank(ts_backfill(mdl257_sentiment_ml, 60), subindustry)",
+"neut": "SUBINDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_backfill(mdl257_score, 60), industry) + group_rank(ts_backfill(mdl257_similarity10q, 60), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_zscore(ts_backfill(mdl257_score, 60), 126), sector)",
+"neut": "SECTOR",
+"decay": 12
+},
+{
+"code": "group_rank(ts_backfill(mdl257_similarity10k, 60), industry) + group_rank(ts_backfill(mdl257_lm_nnc, 60), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "signed_power(group_rank(ts_backfill(mdl257_score, 60), sector) + group_rank(ts_backfill(mdl257_similarity10q, 60), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 15
+}
+]

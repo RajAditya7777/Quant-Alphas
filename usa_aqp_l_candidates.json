@@ -1,0 +1,82 @@
+[
+  {
+    "batch": "L3",
+    "label": "L3_tw_opt_arh",
+    "id": "88VoewQl",
+    "sharpe": 2.12,
+    "fitness": 1.63,
+    "turnover": 0.0846,
+    "ops": 8,
+    "code": "trade_when(rank(adv20) > 0.35, group_rank(ts_rank(atm_call_option_delta_value, 63), industry) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), industry), -1)"
+  },
+  {
+    "batch": "L1",
+    "label": "L1_sp_opt_arh_sec",
+    "id": "e7NpxYxz",
+    "sharpe": 1.93,
+    "fitness": 1.65,
+    "turnover": 0.1303,
+    "ops": 7,
+    "code": "signed_power(group_rank(ts_rank(atm_call_option_delta_value, 63), sector) + group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), sector) - 1.0, 2.0)"
+  },
+  {
+    "batch": "L2",
+    "label": "L2_opt_arh_cnn",
+    "id": "58rbkKKN",
+    "sharpe": 1.91,
+    "fitness": 1.33,
+    "turnover": 0.0989,
+    "ops": 6,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63) + ts_rank(actual_earnings_last_quarter_medium_term, 126) + ts_rank(img_feat1_pca6_us_day1, 63), industry)"
+  },
+  {
+    "batch": "L1",
+    "label": "L1_sp_bf_cnn_sec",
+    "id": "2r90Ng7w",
+    "sharpe": 1.9,
+    "fitness": 1.47,
+    "turnover": 0.0793,
+    "ops": 7,
+    "code": "signed_power(group_rank(ts_delta(avg_first_biasfree_price_target_estimate, 63) / close, sector) + group_rank(img_feat1_pca6_us_day1, sector) - 1.0, 2.0)"
+  },
+  {
+    "batch": "L1",
+    "label": "L1_mul_opt_arh_mkt",
+    "id": "zqgMRxmd",
+    "sharpe": 1.74,
+    "fitness": 1.32,
+    "turnover": 0.101,
+    "ops": 5,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), sector) * group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), sector)"
+  },
+  {
+    "batch": "L1",
+    "label": "L1_tw_bf_cnn_sec",
+    "id": "JjowvAOm",
+    "sharpe": 1.72,
+    "fitness": 1.22,
+    "turnover": 0.0533,
+    "ops": 8,
+    "code": "trade_when(rank(adv20) > 0.42, group_rank(ts_delta(avg_first_biasfree_price_target_estimate, 63) / close, sector) + group_rank(img_feat1_pca6_us_day1, sector), -1)"
+  },
+  {
+    "batch": "L1",
+    "label": "L1_mul_opt_arh_sec",
+    "id": "RR931O1n",
+    "sharpe": 1.69,
+    "fitness": 1.24,
+    "turnover": 0.1017,
+    "ops": 5,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), sector) * group_rank(ts_rank(actual_earnings_last_quarter_medium_term, 126), sector)"
+  },
+  {
+    "batch": "L3",
+    "label": "L3_z_opt_kpi",
+    "id": "2r90NY76",
+    "sharpe": 1.6,
+    "fitness": 1.04,
+    "turnover": 0.153,
+    "ops": 6,
+    "code": "group_rank(ts_zscore(atm_call_option_delta_value, 21), industry) + group_rank(ts_zscore(vec_avg(beat_precision_rate), 63), industry)"
+  }
+]

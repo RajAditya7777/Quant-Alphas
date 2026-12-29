@@ -1,0 +1,16 @@
+[
+  {
+    "batch": "P2",
+    "label": "P2_cnn_cont_arh",
+    "id": "N1L9gKRw",
+    "sharpe": 1.64,
+    "fitness": 1.11,
+    "turnover": 0.1144,
+    "ops": 6,
+    "code": "group_rank(ts_rank(img_feat1_pca6_us_day1, 63) - ts_rank(avg_similarity_ascending_channel, 63) + ts_rank(actual_earnings_last_quarter_medium_term, 252), industry)",
+    "self": 0.641,
+    "self_res": "PASS",
+    "prod": 0.7761,
+    "prod_res": "FAIL"
+  }
+]

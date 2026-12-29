@@ -1,0 +1,12 @@
+SIM 1YO9WJp6 SECTOR 12 1.68 1.27 0.0543 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), sector) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector)
+SIM 1YO9WJpz INDUSTRY 10 1.4 1.06 0.1073 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry)
+SIM 6XZ8MzpG INDUSTRY 10 1.39 1.04 0.1159 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(atm_call_option_delta_value_2, 126), industry)
+SIM leEqarWn INDUSTRY 10 1.56 1.07 0.0622 7 [] PASS | group_rank(ts_rank(ts_delta(avg_third_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+SIM Wj3ql9bj INDUSTRY 10 1.67 1.19 0.0567 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)
+SIM kqv7aQok INDUSTRY 10 1.46 0.95 0.059 5 [] fail | group_rank(ts_rank(num_upward_biasfree_price_target_revisions, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+SIM akeYaobO INDUSTRY 10 1.5 1.03 0.0898 5 [] PASS | group_rank(ts_zscore(atm_call_option_price_sensitivity_3, 126), industry) + group_rank(ts_zscore(actual_earnings_last_quarter_long_term, 126), industry)
+SIM RR93edbe INDUSTRY 10 1.68 1.18 0.0635 7 [] PASS | group_rank(ts_rank(ts_delta(median_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+SIM 88VoNnjW INDUSTRY 10 1.67 1.18 0.0622 7 [] PASS | group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry)
+SIM A1eWxkvl INDUSTRY 10 1.63 1.17 0.1036 5 [] PASS | group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry)
+PASSED 1YO9WJp6 1YO9WJpz 6XZ8MzpG leEqarWn Wj3ql9bj akeYaobO RR93edbe 88VoNnjW A1eWxkvl
+DONE 10 sims 9 passed

@@ -1,0 +1,12 @@
+[
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), sector) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector)","neut":"SECTOR","decay":12},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(atm_call_option_delta_value_2, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_third_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_vs_predicted_surprise_pct_annual_revenue_medium, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(num_upward_biasfree_price_target_revisions, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_zscore(atm_call_option_price_sensitivity_3, 126), industry) + group_rank(ts_zscore(actual_earnings_last_quarter_long_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(median_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(atm_call_option_volatility_level_1, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long, 126), industry)","neut":"INDUSTRY","decay":10}
+]

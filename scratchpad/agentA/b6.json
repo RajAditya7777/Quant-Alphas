@@ -1,0 +1,12 @@
+[
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(ts_backfill(vec_avg(beat_precision_rate), 60), 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(atm_call_option_price_sensitivity_3, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 252), subindustry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), subindustry)","neut":"SUBINDUSTRY","decay":12},
+{"code":"group_rank(ts_rank(ts_delta(mean_bias_adjusted_price_target, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_delta_third_quartile, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry) + group_rank(ts_rank(atm_call_option_volatility_estimate, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(likelihood_of_neutral_tone, 126), industry)","neut":"INDUSTRY","decay":10},
+{"code":"ts_decay_linear(group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry), 10)","neut":"INDUSTRY","decay":4},
+{"code":"rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126)) + rank(ts_rank(actual_earnings_last_quarter_long_term, 126))","neut":"MARKET","decay":10},
+{"code":"group_rank(ts_rank(ts_delta(avg_second_biasfree_price_target_estimate, 63) / close, 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)","neut":"SUBINDUSTRY","decay":10}
+]

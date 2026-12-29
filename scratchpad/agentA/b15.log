@@ -1,0 +1,17 @@
+SIM akeYwWxv SUBINDUSTRY 15 1.28 0.97 0.0274 8 [] fail | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), subindustry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), subindustry)
+SIM QPOJg5KG INDUSTRY 12 1.33 1.08 0.0193 7 [] PASS | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), industry)
+SIM ZYg5MWA1 INDUSTRY 12 1.27 1.02 0.0254 8 [] PASS | group_rank(ts_backfill(vec_avg(directional_accuracy_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)
+SIM MPdWZ50o INDUSTRY 12 1.29 1.04 0.024 8 [] PASS | group_rank(ts_backfill(vec_avg(forecast_accuracy_advantage_percent), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)
+SIM GrXax3g3 INDUSTRY 12 1.29 1.04 0.0251 8 [] PASS | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(forecasted_yoy_change_percent), 60), 252), industry)
+SIM A1eWmOQl INDUSTRY 12 0.08 0.01 0.0409 7 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'LOW_2Y_SHARPE'] fail | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) - group_rank(ts_backfill(vec_avg(miss_precision_rate), 60), industry)
+SIM O0RYV5JR INDUSTRY 12 1.34 1.08 0.0284 4 [] PASS | group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)
+SIM rK93Vrd8 INDUSTRY 12 1.24 0.99 0.0248 8 [] fail | group_rank(ts_backfill(vec_avg(prior_beat_count), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)
+SIM Wj3q0WOj SECTOR 12 1.2 1.01 0.0195 8 [] fail | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), sector) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), sector)
+SIM YP8rJW1q INDUSTRY 8 1.32 1.07 0.0277 8 [] PASS | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)
+{"id": "MPdWZ50o", "prod_corr": 0.9293, "self_corr": null, "qualifies": false, "sharpe": 1.29, "fitness": 1.04, "neutralization": "INDUSTRY", "decay": 12, "datasets_used": ["equity_kpi_forecast"]}
+{"id": "QPOJg5KG", "prod_corr": 0.9034, "self_corr": null, "qualifies": false, "sharpe": 1.33, "fitness": 1.08, "neutralization": "INDUSTRY", "decay": 12, "datasets_used": ["equity_kpi_forecast"]}
+{"id": "ZYg5MWA1", "prod_corr": null, "self_corr": null, "qualifies": false, "sharpe": 1.27, "fitness": 1.02, "neutralization": "INDUSTRY", "decay": 12, "datasets_used": ["equity_kpi_forecast"]}
+{"id": "GrXax3g3", "prod_corr": 0.92, "self_corr": null, "qualifies": false, "sharpe": 1.29, "fitness": 1.04, "neutralization": "INDUSTRY", "decay": 12, "datasets_used": ["equity_kpi_forecast"]}
+{"id": "YP8rJW1q", "prod_corr": 0.9169, "self_corr": null, "qualifies": false, "sharpe": 1.32, "fitness": 1.07, "neutralization": "INDUSTRY", "decay": 8, "datasets_used": ["equity_kpi_forecast"]}
+{"id": "O0RYV5JR", "prod_corr": null, "self_corr": null, "qualifies": false, "sharpe": 1.34, "fitness": 1.08, "neutralization": "INDUSTRY", "decay": 12, "datasets_used": ["equity_kpi_forecast"]}
+DONE 10 sims 6 passed

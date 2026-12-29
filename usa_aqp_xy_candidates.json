@@ -1,0 +1,12 @@
+[
+  {
+    "batch": "Y",
+    "label": "Y10_opt_kpi_s",
+    "id": "rK93l33o",
+    "sharpe": 1.81,
+    "fitness": 1.28,
+    "turnover": 0.1379,
+    "ops": 7,
+    "code": "group_rank(ts_rank(atm_call_option_delta_value, 63), subindustry) + group_rank(ts_rank(ts_backfill(vec_avg(beat_precision_rate), 60), 126), subindustry)"
+  }
+]

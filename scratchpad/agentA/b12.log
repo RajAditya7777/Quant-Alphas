@@ -1,0 +1,11 @@
+SIM GrXazn3Z INDUSTRY 12 -0.13 -0.02 0.0734 3 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(ts_backfill(fnd67_y_pred_prob_4, 60), 126), industry)
+SIM omRpGn32 INDUSTRY 12 -0.49 -0.17 0.0742 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | -group_rank(ts_rank(ts_backfill(fnd67_y_pred_prob_0, 60), 126), industry)
+SIM 9q8vM9a9 INDUSTRY 12 0.07 0.04 0.092 5 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'LOW_2Y_SHARPE'] fail | group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), industry) - group_rank(ts_backfill(fnd67_y_pred_prob_0, 60), industry)
+SIM RR93zN2b INDUSTRY 12 -0.03 -0.01 0.0767 2 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | group_rank(ts_backfill(fnd67_predict_label, 60), industry)
+SIM VkZ9zX25 INDUSTRY 15 0.6 0.22 0.0647 3 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(ts_backfill(fnd67_ihh, 60), 252), industry)
+SIM Wj3qzNaZ INDUSTRY 15 -0.6 -0.22 0.0647 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | -group_rank(ts_rank(ts_backfill(fnd67_ihh, 60), 252), industry)
+SIM XgVrzkk5 INDUSTRY 15 -0.45 -0.17 0.0333 3 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(ts_backfill(fnd67_coverage_days, 60), 252), industry)
+SIM akeYzNNW INDUSTRY 12 0.25 0.1 0.0689 5 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'LOW_2Y_SHARPE'] fail | group_rank(ts_backfill(fnd67_y_pred_prob_3, 60), industry) + group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), industry)
+SIM E5N7zqqG SUBINDUSTRY 15 0.08 0.04 0.0888 5 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'LOW_2Y_SHARPE'] fail | group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), subindustry) - group_rank(ts_backfill(fnd67_y_pred_prob_0, 60), subindustry)
+SIM 1YO9KooW SECTOR 12 0.03 0.01 0.095 6 ['LOW_SHARPE', 'LOW_FITNESS', 'CONCENTRATED_WEIGHT', 'LOW_2Y_SHARPE'] fail | signed_power(group_rank(ts_backfill(fnd67_y_pred_prob_4, 60), sector) - group_rank(ts_backfill(fnd67_y_pred_prob_0, 60), sector), 2.0)
+DONE 10 sims 0 passed

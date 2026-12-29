@@ -1,0 +1,12 @@
+SIM 2r9063VP INDUSTRY 12 0.52 0.17 0.0577 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(ts_backfill(vec_avg(consensus_surprise_percentage_quarterly), 60), 126), industry)
+SIM vRZqGW7A INDUSTRY 12 -0.65 -0.33 0.0407 5 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'IS_LADDER_SHARPE'] fail | -group_rank(ts_backfill(vec_avg(consensus_stddev_estimate_quarterly), 60) / close, industry)
+SIM rK93GZaa INDUSTRY 12 0.96 0.43 0.0585 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(ts_backfill(vec_avg(consensus_vs_actual_diff_quarterly), 60), 126), industry)
+SIM 0mxlg1Vv INDUSTRY 12 -0.95 -0.53 0.0451 7 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | -group_rank(ts_backfill(vec_avg(consensus_high_estimate_quarterly), 60) - ts_backfill(vec_avg(consensus_low_estimate_quarterly), 60), industry)
+SIM pwxXG92V INDUSTRY 15 1.03 0.53 0.0577 4 [] fail | group_rank(ts_rank(ts_backfill(vec_avg(consensus_mean_estimate_quarterly), 60), 252), industry)
+SIM qMO1GQaj INDUSTRY 12 1.04 0.56 0.0667 5 [] fail | group_rank(ts_delta(ts_backfill(vec_avg(consensus_mean_estimate_quarterly), 60), 63) / close, industry)
+SIM xAV6GJLW INDUSTRY 10 1.01 0.53 0.0549 7 [] fail | group_rank(ts_rank(ts_backfill(vec_avg(consensus_surprise_percentage_quarterly), 60), 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)
+SIM ZYg5zO88 INDUSTRY 12 1.31 1.06 0.0238 8 [] PASS | group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)
+SIM Wj3qzv5Q SUBINDUSTRY 15 0.19 0.03 0.0593 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(ts_backfill(vec_avg(consensus_surprise_percentage_quarterly), 60), 126), subindustry)
+SIM blJkzewq SECTOR 12 0.92 0.54 0.0595 5 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | group_rank(ts_delta(ts_backfill(vec_avg(consensus_mean_estimate_quarterly), 60), 126) / close, sector)
+{"id": "ZYg5zO88", "prod_corr": 0.9169, "self_corr": null, "qualifies": false, "sharpe": 1.31, "fitness": 1.06, "neutralization": "INDUSTRY", "decay": 12, "datasets_used": ["equity_kpi_forecast"]}
+DONE 10 sims 1 passed

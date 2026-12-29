@@ -1,0 +1,1166 @@
+{
+ "board_gov_stats": {
+  "total": 46,
+  "good_count": 46,
+  "top": [
+   {
+    "id": "surname_concentration_management",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.5948,
+    "userCount": 3,
+    "desc": "Logarithmic measure of surname concentration among management team members."
+   },
+   {
+    "id": "multiple_ceo_indicator",
+    "type": "MATRIX",
+    "alphaCount": 4,
+    "coverage": 0.9482,
+    "userCount": 4,
+    "desc": "Flag indicating if a company has more than one CEO at the same time."
+   },
+   {
+    "id": "surname_concentration_board",
+    "type": "MATRIX",
+    "alphaCount": 7,
+    "coverage": 0.9482,
+    "userCount": 7,
+    "desc": "Logarithmic measure of surname concentration among board members."
+   },
+   {
+    "id": "male_ratio_management",
+    "type": "MATRIX",
+    "alphaCount": 7,
+    "coverage": 0.9411,
+    "userCount": 7,
+    "desc": "Fraction of management team members who are male."
+   },
+   {
+    "id": "ceo_gender_flag",
+    "type": "MATRIX",
+    "alphaCount": 7,
+    "coverage": 0.9334,
+    "userCount": 7,
+    "desc": "Binary indicator for CEO gender (1=male, 0=female)."
+   },
+   {
+    "id": "personnel_join_rate_6m_total",
+    "type": "MATRIX",
+    "alphaCount": 9,
+    "coverage": 0.912,
+    "userCount": 8,
+    "desc": "Proportion of all directors and executives who joined in the past six months."
+   },
+   {
+    "id": "doctorate_share_total_personnel",
+    "type": "MATRIX",
+    "alphaCount": 10,
+    "coverage": 0.9482,
+    "userCount": 9,
+    "desc": "Proportion of all directors and executives holding doctoral degrees."
+   },
+   {
+    "id": "surname_concentration_total_personnel",
+    "type": "MATRIX",
+    "alphaCount": 10,
+    "coverage": 0.9482,
+    "userCount": 8,
+    "desc": "Logarithmic measure of surname concentration among all directors and executives."
+   },
+   {
+    "id": "management_team_size",
+    "type": "MATRIX",
+    "alphaCount": 10,
+    "coverage": 0.9411,
+    "userCount": 9,
+    "desc": "Number of management team members in the company."
+   },
+   {
+    "id": "min_chief_officer_tenure_days",
+    "type": "MATRIX",
+    "alphaCount": 10,
+    "coverage": 0.9353,
+    "userCount": 10,
+    "desc": "Minimum tenure in days among chief officers in the company."
+   }
+  ]
+ },
+ "board_network": {
+  "total": 17,
+  "good_count": 13,
+  "top": [
+   {
+    "id": "total_company_market_value",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.7887,
+    "userCount": 1,
+    "desc": "Company market capitalization in millions"
+   },
+   {
+    "id": "network_authority_centrality_metric",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.7887,
+    "userCount": 2,
+    "desc": "Authority Score in the resulting Director Network"
+   },
+   {
+    "id": "network_eigenvector_centrality_metric",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.7887,
+    "userCount": 2,
+    "desc": "Eigenvector centrality score in the director network"
+   },
+   {
+    "id": "network_hub_centrality_metric",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.7887,
+    "userCount": 2,
+    "desc": "Hub Score in the resulting Director Network"
+   },
+   {
+    "id": "network_outward_coreness_metric",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.7887,
+    "userCount": 2,
+    "desc": "(Out) Score in the resulting Director Network"
+   },
+   {
+    "id": "mean_connection_significance_weighted_by_market_value",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.7886,
+    "userCount": 3,
+    "desc": "Average Importance scaled by Market Cap of external company"
+   },
+   {
+    "id": "mean_connection_significance_score",
+    "type": "MATRIX",
+    "alphaCount": 4,
+    "coverage": 0.7887,
+    "userCount": 3,
+    "desc": "Average Importance of the connected people"
+   },
+   {
+    "id": "total_board_network_links",
+    "type": "MATRIX",
+    "alphaCount": 5,
+    "coverage": 0.7887,
+    "userCount": 3,
+    "desc": "Total number of connections, allowing multiple connections to the same person via differen"
+   },
+   {
+    "id": "network_betweenness_centrality_metric",
+    "type": "MATRIX",
+    "alphaCount": 7,
+    "coverage": 0.7887,
+    "userCount": 5,
+    "desc": "Betweenness centrality score in the director network"
+   },
+   {
+    "id": "network_pagerank_centrality_metric",
+    "type": "MATRIX",
+    "alphaCount": 7,
+    "coverage": 0.7887,
+    "userCount": 6,
+    "desc": "PageRank centrality score in the director network"
+   }
+  ]
+ },
+ "creator_signal_perf": {
+  "total": 50,
+  "good_count": 47,
+  "top": [
+   {
+    "id": "asset_correct_short_predictions_count_2",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6525,
+    "userCount": 0,
+    "desc": "Number of correct short-biased predictions for a specific asset."
+   },
+   {
+    "id": "asset_prediction_confidence_ratio_2",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6525,
+    "userCount": 0,
+    "desc": "Ratio of current confidence score to the maximum confidence score for an asset."
+   },
+   {
+    "id": "asset_small_target_quick_horizon_return_2",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6525,
+    "userCount": 1,
+    "desc": "Percentage return for an asset using small price targets and short timeframes."
+   },
+   {
+    "id": "bear_market_aggregate_portfolio_gain",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6525,
+    "userCount": 1,
+    "desc": "Aggregate percentage return for all positions during bear market periods."
+   },
+   {
+    "id": "asset_large_target_long_horizon_return",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6463,
+    "userCount": 1,
+    "desc": "Percentage return for an asset using large price targets and extended timeframes."
+   },
+   {
+    "id": "asset_prediction_success_rate",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6463,
+    "userCount": 0,
+    "desc": "Ratio of correct predictions to total predictions for an asset."
+   },
+   {
+    "id": "asset_total_predictions_count",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6463,
+    "userCount": 1,
+    "desc": "Total number of predictions made for a specific asset."
+   },
+   {
+    "id": "asset_aggregate_portfolio_return",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6015,
+    "userCount": 1,
+    "desc": "Total percentage return for an asset using all price and time targets."
+   },
+   {
+    "id": "asset_medium_target_mid_horizon_return",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6015,
+    "userCount": 1,
+    "desc": "Percentage return for an asset using medium price targets and mid-range timeframes."
+   },
+   {
+    "id": "asset_prediction_accuracy_score",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.6015,
+    "userCount": 1,
+    "desc": "Weighted score reflecting prediction accuracy and volume for an asset."
+   }
+  ]
+ },
+ "analyst_base_ref": {
+  "total": 28,
+  "good_count": 23,
+  "top": [
+   {
+    "id": "num_estimates_consensus_quarterly",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.9006,
+    "userCount": 1,
+    "desc": "Number of contributing estimates in the consensus snapshot"
+   },
+   {
+    "id": "consensus_high_estimate_quarterly",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.9001,
+    "userCount": 1,
+    "desc": "highest individual analyst estimate in the consensus snapshot for the metric and quarter"
+   },
+   {
+    "id": "consensus_mean_estimate_annual",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.3696,
+    "userCount": 1,
+    "desc": "Mean (average) of analyst estimates in the consensus snapshot"
+   },
+   {
+    "id": "consensus_vs_actual_diff_annual",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.3696,
+    "userCount": 0,
+    "desc": "Difference between the actual value and the consensus (typically actual minus mean), in th"
+   },
+   {
+    "id": "num_estimates_consensus_annual",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.3696,
+    "userCount": 0,
+    "desc": "Number of contributing analyst estimates in the consensus snapshot"
+   },
+   {
+    "id": "consensus_surprise_percentage_annual",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.3678,
+    "userCount": 1,
+    "desc": "Percentage difference between consensus estimate and actual value for the annual period."
+   },
+   {
+    "id": "consensus_median_estimate_annual",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.3586,
+    "userCount": 1,
+    "desc": "Median of analyst estimates in the consensus snapshot"
+   },
+   {
+    "id": "actual_category_quarterly",
+    "type": "VECTOR",
+    "alphaCount": 2,
+    "coverage": 0.9017,
+    "userCount": 2,
+    "desc": "Classification of the quarterly actual value (e.g., earnings, revenue)."
+   },
+   {
+    "id": "consensus_median_estimate_quarterly",
+    "type": "VECTOR",
+    "alphaCount": 2,
+    "coverage": 0.9001,
+    "userCount": 2,
+    "desc": "Median of analyst estimates in the consensus snapshot"
+   },
+   {
+    "id": "consensus_low_estimate_annual",
+    "type": "VECTOR",
+    "alphaCount": 2,
+    "coverage": 0.3695,
+    "userCount": 2,
+    "desc": "Lowest contributing analyst estimate in the consensus snapshot for the metric"
+   }
+  ]
+ },
+ "analyst_earnings_ibes": {
+  "total": 42,
+  "good_count": 42,
+  "top": [
+   {
+    "id": "shares_outstanding_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 1.0,
+    "userCount": 2,
+    "desc": "Shares outstanding as of the as-of-date (PIT, D1-delayed, event-masked)"
+   },
+   {
+    "id": "trading_volume_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 1.0,
+    "userCount": 2,
+    "desc": "Daily traded share volume for the security (PIT, D1-delayed, event-masked)"
+   },
+   {
+    "id": "two_fifty_day_total_return_dlra1",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 1.0,
+    "userCount": 2,
+    "desc": "Rolling stock return over the last 250 trading days for Europe; D1-delayed, point-in-time,"
+   },
+   {
+    "id": "highest_price_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 4,
+    "coverage": 1.0,
+    "userCount": 3,
+    "desc": "Highest trade price of the day (split/FX-adjusted, PIT, D1-delayed, event-masked)"
+   },
+   {
+    "id": "lowest_price_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 4,
+    "coverage": 1.0,
+    "userCount": 3,
+    "desc": "Lowest trade price of the day (split/FX-adjusted, PIT, D1-delayed, event-masked)"
+   },
+   {
+    "id": "opening_price_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 4,
+    "coverage": 1.0,
+    "userCount": 4,
+    "desc": "Opening price for the day (split/FX-adjusted, PIT, D1-delayed, event-masked)"
+   },
+   {
+    "id": "market_capitalization_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 5,
+    "coverage": 1.0,
+    "userCount": 4,
+    "desc": "Market capitalization as of the as-of-date close, computed as price \u00d7 shares outstanding ("
+   },
+   {
+    "id": "one_twenty_day_total_return_dlra1",
+    "type": "MATRIX",
+    "alphaCount": 5,
+    "coverage": 1.0,
+    "userCount": 4,
+    "desc": "Rolling stock return over the last 120 trading days for Europe; D1-delayed, point-in-time,"
+   },
+   {
+    "id": "twenty_day_total_return_dlra1",
+    "type": "MATRIX",
+    "alphaCount": 5,
+    "coverage": 1.0,
+    "userCount": 4,
+    "desc": "Rolling stock return over the last 20 trading days for Europe; D1-delayed, point-in-time, "
+   },
+   {
+    "id": "closing_price_dlr3",
+    "type": "MATRIX",
+    "alphaCount": 6,
+    "coverage": 1.0,
+    "userCount": 5,
+    "desc": "Closing price for the day (split/FX-adjusted, PIT, D1-delayed, event-masked)"
+   }
+  ]
+ },
+ "earnings7": {
+  "total": 40,
+  "good_count": 34,
+  "top": [
+   {
+    "id": "dividend_payment_frequency_2",
+    "type": "VECTOR",
+    "alphaCount": 5,
+    "coverage": 0.5033,
+    "userCount": 3,
+    "desc": "How often the dividend is paid (e.g., annual, quarterly) as an integer frequency code"
+   },
+   {
+    "id": "dividend_amount_original_currency_fast_d1",
+    "type": "VECTOR",
+    "alphaCount": 6,
+    "coverage": 0.4987,
+    "userCount": 6,
+    "desc": "The currency code (integer) representing the original currency in which the dividend amoun"
+   },
+   {
+    "id": "dividend_payment_frequency_2_fast_d1",
+    "type": "VECTOR",
+    "alphaCount": 7,
+    "coverage": 0.5033,
+    "userCount": 5,
+    "desc": "How often the dividend is paid (e.g., annual, quarterly) as an integer frequency code"
+   },
+   {
+    "id": "dividend_amount_original_currency",
+    "type": "VECTOR",
+    "alphaCount": 9,
+    "coverage": 0.4987,
+    "userCount": 9,
+    "desc": "The currency code (integer) representing the original currency in which the dividend amoun"
+   },
+   {
+    "id": "eps_original_currency",
+    "type": "VECTOR",
+    "alphaCount": 11,
+    "coverage": 0.9343,
+    "userCount": 11,
+    "desc": "Currency code for the original currency in which EPS was reported"
+   },
+   {
+    "id": "ern7_div_amount_usd_fast_d1",
+    "type": "VECTOR",
+    "alphaCount": 14,
+    "coverage": 0.5041,
+    "userCount": 14,
+    "desc": "Dividend amount paid per share, converted into US dollars"
+   },
+   {
+    "id": "eps_original_currency_fast_d1",
+    "type": "VECTOR",
+    "alphaCount": 15,
+    "coverage": 0.933,
+    "userCount": 15,
+    "desc": "Currency code for the original currency in which EPS was reported"
+   },
+   {
+    "id": "eps_fiscal_year_fast_d1",
+    "type": "VECTOR",
+    "alphaCount": 17,
+    "coverage": 0.9519,
+    "userCount": 15,
+    "desc": "Fiscal year to which the reported EPS relates"
+   },
+   {
+    "id": "ern7_co_spe_fast_d1",
+    "type": "VECTOR",
+    "alphaCount": 17,
+    "coverage": 0.8993,
+    "userCount": 14,
+    "desc": "Reported earnings per share in original currency"
+   },
+   {
+    "id": "confcall_financial_year",
+    "type": "VECTOR",
+    "alphaCount": 17,
+    "coverage": 0.8392,
+    "userCount": 15,
+    "desc": "Fiscal year for which the conference call is relevant or reported"
+   }
+  ]
+ },
+ "finnews_nlp_scores": {
+  "total": 50,
+  "good_count": 28,
+  "top": [
+   {
+    "id": "average_negative_sentiment_score_5",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Average negative sentiment score (0\u20131) across Dow Jones Newswires stories linked to the st"
+   },
+   {
+    "id": "average_neutral_sentiment_score_3",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Mean neutral polarity score across Dow Jones Newswires stories linked to the stock on that"
+   },
+   {
+    "id": "average_neutral_sentiment_score_4",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Mean neutral sentiment (polarity) score across stories mapped to the stock on that day"
+   },
+   {
+    "id": "lower_confidence_negative_sentiment_1",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Lower 95% confidence bound for the daily mean negative sentiment score (polarity in [0,1])"
+   },
+   {
+    "id": "lower_confidence_negative_sentiment_5",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Lower 95% confidence bound for the mean negative sentiment score (0\u20131) for a given stock a"
+   },
+   {
+    "id": "lower_confidence_neutral_sentiment_1",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 0,
+    "desc": "Lower 95% confidence bound for the daily mean neutral sentiment score (polarity in [0,1]) "
+   },
+   {
+    "id": "lower_confidence_neutral_sentiment_2",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Lower 95% confidence bound for the mean neutral sentiment polarity score for the stock on "
+   },
+   {
+    "id": "lower_confidence_positive_sentiment_3",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Lower 95% confidence bound for the mean positive polarity score for the stock that day"
+   },
+   {
+    "id": "lower_confidence_positive_sentiment_5",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Lower 95% confidence bound for the mean positive sentiment score (0\u20131) for a given stock a"
+   },
+   {
+    "id": "maximum_negative_sentiment_score_5",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 1.0,
+    "userCount": 1,
+    "desc": "Maximum negative sentiment score (0\u20131) observed among Dow Jones Newswires stories linked t"
+   }
+  ]
+ },
+ "equity_kpi_forecast": {
+  "total": 22,
+  "good_count": 21,
+  "top": [
+   {
+    "id": "prior_miss_count",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.3666,
+    "userCount": 1,
+    "desc": "Count of the last 12 quarters where the company missed consensus"
+   },
+   {
+    "id": "directional_confidence_flag",
+    "type": "VECTOR",
+    "alphaCount": 2,
+    "coverage": 0.3696,
+    "userCount": 2,
+    "desc": "Confidence that the beat/miss direction relative to consensus is correct (0\u2013100)"
+   },
+   {
+    "id": "data_backfill_flag",
+    "type": "VECTOR",
+    "alphaCount": 3,
+    "coverage": 0.3804,
+    "userCount": 3,
+    "desc": "Boolean flag indicating the row was produced by historical backfill rather than live on Ac"
+   },
+   {
+    "id": "forecast_beat_indicator",
+    "type": "VECTOR",
+    "alphaCount": 3,
+    "coverage": 0.3804,
+    "userCount": 3,
+    "desc": "Indicates whether OdinUltra's forecast beat consensus estimates"
+   },
+   {
+    "id": "predicted_metric_value",
+    "type": "VECTOR",
+    "alphaCount": 3,
+    "coverage": 0.3804,
+    "userCount": 3,
+    "desc": "Model\u2019s point forecast for the specified metric (units depend on the metric)"
+   },
+   {
+    "id": "analyst_consensus_value",
+    "type": "VECTOR",
+    "alphaCount": 4,
+    "coverage": 0.3804,
+    "userCount": 4,
+    "desc": "Street/aggregated analyst consensus estimate for the metric (same units as the metric)"
+   },
+   {
+    "id": "forecast_miss_indicator",
+    "type": "VECTOR",
+    "alphaCount": 6,
+    "coverage": 0.3804,
+    "userCount": 3,
+    "desc": "Indicates whether OdinUltra's forecast misses consensus estimates"
+   },
+   {
+    "id": "quarter_duration_days",
+    "type": "VECTOR",
+    "alphaCount": 6,
+    "coverage": 0.3804,
+    "userCount": 5,
+    "desc": "Total number of calendar days in the fiscal quarter (integer)"
+   },
+   {
+    "id": "model_confidence_flag",
+    "type": "VECTOR",
+    "alphaCount": 6,
+    "coverage": 0.3654,
+    "userCount": 5,
+    "desc": "Indicates that the OdinUltra Difference with Consensus is larger than OdinUltra's model hi"
+   },
+   {
+    "id": "numerical_confidence_flag",
+    "type": "VECTOR",
+    "alphaCount": 6,
+    "coverage": 0.3651,
+    "userCount": 4,
+    "desc": "Confidence that the forecast magnitude is accurate (0\u2013100)"
+   }
+  ]
+ },
+ "earningscall_embed": {
+  "total": 50,
+  "good_count": 28,
+  "top": [
+   {
+    "id": "analyst_embedding_component_109",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.8496,
+    "userCount": 1,
+    "desc": "Value of the 109th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_117",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.8496,
+    "userCount": 1,
+    "desc": "Value of the 117th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_21",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.8496,
+    "userCount": 1,
+    "desc": "Value of the 21st analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_22",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.8496,
+    "userCount": 0,
+    "desc": "Value of the 22nd analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_24",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.8496,
+    "userCount": 1,
+    "desc": "Value of the 24th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_35",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.8496,
+    "userCount": 1,
+    "desc": "Value of the 35th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_112",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.8496,
+    "userCount": 2,
+    "desc": "Value of the 112th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_12",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.8496,
+    "userCount": 2,
+    "desc": "Value of the 12th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_15",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.8496,
+    "userCount": 2,
+    "desc": "Value of the 15th analyst-related embedding component for the call."
+   },
+   {
+    "id": "analyst_embedding_component_17",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.8496,
+    "userCount": 2,
+    "desc": "Value of the 17th analyst-related embedding component for the call."
+   }
+  ]
+ },
+ "behavioral_signals": {
+  "total": 7,
+  "good_count": 7,
+  "top": [
+   {
+    "id": "extreme_daily_return_indicator",
+    "type": "VECTOR",
+    "alphaCount": 7,
+    "coverage": 0.8666,
+    "userCount": 6,
+    "desc": "Degree of Return Extremeness; measures how extreme the most extreme daily positive and neg"
+   },
+   {
+    "id": "total_equity_market_value_usd",
+    "type": "VECTOR",
+    "alphaCount": 8,
+    "coverage": 0.8666,
+    "userCount": 7,
+    "desc": "Market capitalization of the company in US dollars on the factor computation date"
+   },
+   {
+    "id": "price_path_curvature_measure",
+    "type": "VECTOR",
+    "alphaCount": 15,
+    "coverage": 0.8666,
+    "userCount": 15,
+    "desc": "Price-Path Convexity; measures the curvature (convexity/concavity) of recent price path, i"
+   },
+   {
+    "id": "chronological_return_sequence_correlation",
+    "type": "VECTOR",
+    "alphaCount": 33,
+    "coverage": 0.8666,
+    "userCount": 25,
+    "desc": "Chronological Return Ordering; correlation of daily return magnitude with their sequence, "
+   },
+   {
+    "id": "visual_price_path_shape_score",
+    "type": "VECTOR",
+    "alphaCount": 33,
+    "coverage": 0.8666,
+    "userCount": 24,
+    "desc": "Visual Shape Score; measures the fraction of the price path above or below the straight li"
+   },
+   {
+    "id": "salience_weighted_return_score",
+    "type": "VECTOR",
+    "alphaCount": 34,
+    "coverage": 0.8666,
+    "userCount": 24,
+    "desc": "Salience Theory Value; measures the impact of standout past daily returns by comparing sal"
+   },
+   {
+    "id": "consecutive_return_streak_length",
+    "type": "VECTOR",
+    "alphaCount": 105,
+    "coverage": 0.8666,
+    "userCount": 83,
+    "desc": "Streak in Returns; length and direction (+/-) of most recent consecutive up or down daily "
+   }
+  ]
+ },
+ "dl_volume_pred": {
+  "total": 8,
+  "good_count": 8,
+  "top": [
+   {
+    "id": "volume_ratio_prediction_from_volume_image",
+    "type": "MATRIX",
+    "alphaCount": 7,
+    "coverage": 1.0,
+    "userCount": 7,
+    "desc": "Predicted ratio of future to current volume using direct volume chart image analysis."
+   },
+   {
+    "id": "volume_ratio_prediction_from_news_image",
+    "type": "MATRIX",
+    "alphaCount": 10,
+    "coverage": 1.0,
+    "userCount": 10,
+    "desc": "Predicted ratio of future to current volume using news count chart image analysis."
+   },
+   {
+    "id": "volume_ratio_prediction_from_pva20_image",
+    "type": "MATRIX",
+    "alphaCount": 12,
+    "coverage": 1.0,
+    "userCount": 6,
+    "desc": "Predicted ratio of future to current volume using price-volume average 20-day chart image."
+   },
+   {
+    "id": "volume_ratio_prediction_from_ohlcv_image",
+    "type": "MATRIX",
+    "alphaCount": 14,
+    "coverage": 1.0,
+    "userCount": 11,
+    "desc": "As-of T\u20131 predicted next-day trading volume normalized (usually volume/ADV20), using only "
+   },
+   {
+    "id": "predicted_daily_volume_from_volume_image",
+    "type": "MATRIX",
+    "alphaCount": 25,
+    "coverage": 1.0,
+    "userCount": 24,
+    "desc": "Estimated daily trading volume based on direct volume chart image analysis."
+   },
+   {
+    "id": "predicted_daily_volume_from_pva20_image",
+    "type": "MATRIX",
+    "alphaCount": 29,
+    "coverage": 1.0,
+    "userCount": 20,
+    "desc": "Estimated daily trading volume derived from price-volume average 20-day chart image."
+   },
+   {
+    "id": "predicted_daily_volume_from_news_image",
+    "type": "MATRIX",
+    "alphaCount": 31,
+    "coverage": 1.0,
+    "userCount": 25,
+    "desc": "Estimated daily trading volume based on news count chart image analysis."
+   },
+   {
+    "id": "predicted_daily_volume_from_ohlcv_image",
+    "type": "MATRIX",
+    "alphaCount": 52,
+    "coverage": 1.0,
+    "userCount": 44,
+    "desc": "As-of T-1 predicted next-day trading volume normalized as specified by the USA_IMG_pred_OH"
+   }
+  ]
+ },
+ "analyst49": {
+  "total": 50,
+  "good_count": 37,
+  "top": [
+   {
+    "id": "anl49_averageannualrelativepeindicator",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.9638,
+    "userCount": 0,
+    "desc": "Average annual relative PE indicator"
+   },
+   {
+    "id": "anl49_4thfiscalquarterearningspershareindicator",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.5167,
+    "userCount": 0,
+    "desc": "Fourth fiscal quarter earnings per share indicator"
+   },
+   {
+    "id": "anl49_alldividendstonetprofitindicator",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.5167,
+    "userCount": 0,
+    "desc": "All dividends to net profit indicator"
+   },
+   {
+    "id": "anl49_annualfiscalsalesorrevenuesindicator",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.5167,
+    "userCount": 1,
+    "desc": "Annual fiscal sales or revenues indicator"
+   },
+   {
+    "id": "anl49_35estd35yrlowappreciationtarget",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.4991,
+    "userCount": 1,
+    "desc": "Estimated 3\u20135 year low appreciation target (scenario-based)"
+   },
+   {
+    "id": "anl49_35projected35yearhighpricetarget",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.4991,
+    "userCount": 1,
+    "desc": "3\u20135 year high price target estimate (scenario-based)"
+   },
+   {
+    "id": "anl49_35projected35yearlowpricetarget",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.4991,
+    "userCount": 1,
+    "desc": "3\u20135 year low price target estimate (scenario-based)"
+   },
+   {
+    "id": "anl49_4thfiscalquarterearningspershare",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.493,
+    "userCount": 1,
+    "desc": "Earnings per share in the fourth fiscal quarter"
+   },
+   {
+    "id": "anl49_4thfiscalquartersalesorrevenues",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.4746,
+    "userCount": 1,
+    "desc": "Sales or revenues in the fourth fiscal quarter"
+   },
+   {
+    "id": "anl49_35estd35yrgrowthratedividendspershare",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.4644,
+    "userCount": 0,
+    "desc": "Estimated 3\u20135 year growth rate of dividends per share; units: percentage"
+   }
+  ]
+ },
+ "analyst83": {
+  "total": 50,
+  "good_count": 34,
+  "top": [
+   {
+    "id": "anl83_aq_ifg_oec",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7879,
+    "userCount": 0,
+    "desc": "The GFI score of CEO in Q&A"
+   },
+   {
+    "id": "anl83_aq_lgkf_ofc",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7879,
+    "userCount": 1,
+    "desc": "The FKGL score of CFO in Q&A"
+   },
+   {
+    "id": "anl83_aq_scd_oec",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7879,
+    "userCount": 1,
+    "desc": "The DCS score of CEO in Q&A"
+   },
+   {
+    "id": "anl83_aq_lgkf",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7874,
+    "userCount": 0,
+    "desc": "The FKGL score in the Q&A section"
+   },
+   {
+    "id": "analyst_lix_score_qa",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7769,
+    "userCount": 1,
+    "desc": "The LIX score of Sell Side analysts during the Q&A section"
+   },
+   {
+    "id": "anl83_analyst_gfi_qa",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7769,
+    "userCount": 1,
+    "desc": "The GFI score of Sell Side Analysts during the Q&A section"
+   },
+   {
+    "id": "analyst_word_count_presentation",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.7631,
+    "userCount": 1,
+    "desc": "Number of words spoken by sell-side analysts during the presentation section"
+   },
+   {
+    "id": "anl83_actinvoratiocfopres",
+    "type": "VECTOR",
+    "alphaCount": 1,
+    "coverage": 0.5812,
+    "userCount": 1,
+    "desc": "Ratio of CFO words to total executive words during the Presentation"
+   },
+   {
+    "id": "anl83_aq_erf_oec",
+    "type": "VECTOR",
+    "alphaCount": 2,
+    "coverage": 0.7879,
+    "userCount": 2,
+    "desc": "The FRE score of CEO in Q&A"
+   },
+   {
+    "id": "anl83_aq_ira_oec",
+    "type": "VECTOR",
+    "alphaCount": 2,
+    "coverage": 0.7879,
+    "userCount": 2,
+    "desc": "The ARI score of CEO in Q&A"
+   }
+  ]
+ },
+ "fundamental23": {
+  "total": 50,
+  "good_count": 44,
+  "top": [
+   {
+    "id": "amortization_of_acquired_assets",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.7994,
+    "userCount": 1,
+    "desc": "Amortization expense related to acquired assets during the period."
+   },
+   {
+    "id": "allowance_for_doubtful_accounts",
+    "type": "MATRIX",
+    "alphaCount": 1,
+    "coverage": 0.393,
+    "userCount": 1,
+    "desc": "[Quarterly] Advertising Expense, Supplemental"
+   },
+   {
+    "id": "accounts_receivable_total_6",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.9034,
+    "userCount": 2,
+    "desc": "Total value of accounts receivable outstanding at period end."
+   },
+   {
+    "id": "accounts_receivable_gross_2",
+    "type": "MATRIX",
+    "alphaCount": 2,
+    "coverage": 0.6445,
+    "userCount": 2,
+    "desc": "[Quarterly] Accounts Receivable - Trade, Gross"
+   },
+   {
+    "id": "accumulated_depreciation_2",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.9571,
+    "userCount": 3,
+    "desc": "Total depreciation accumulated on tangible assets to date."
+   },
+   {
+    "id": "accumulated_amortization_of_capital_assets",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.8954,
+    "userCount": 3,
+    "desc": "Total accumulated amortization of capital assets."
+   },
+   {
+    "id": "accumulated_amortization_contracts",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.8552,
+    "userCount": 3,
+    "desc": "Cumulative amortization recorded for contracts or similar intangible assets."
+   },
+   {
+    "id": "accounts_payable_trade_creditors",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.7872,
+    "userCount": 3,
+    "desc": "Accounts payable to trade creditors."
+   },
+   {
+    "id": "accumulated_other_assets",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.7844,
+    "userCount": 3,
+    "desc": "Total accumulated other assets at period end."
+   },
+   {
+    "id": "annual_earnings_from_associates",
+    "type": "MATRIX",
+    "alphaCount": 3,
+    "coverage": 0.4409,
+    "userCount": 2,
+    "desc": "Share of annual profit or loss from investments in associates."
+   }
+  ]
+ }
+}

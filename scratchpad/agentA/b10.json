@@ -1,0 +1,52 @@
+[
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_call_volatility_720d_long_term_2, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_call_volatility_180d_medium_term_2, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_put_volatility_60d_medium_term_2, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(gaussian_move_percent_6, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(gaussian_move_percent_9, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(downward_lognorm_move_percent_6, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_call_volatility_150d_short_term, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long, 126), sector) + group_rank(ts_rank(gaussian_move_percent_365, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long, 126), sector) + group_rank(ts_rank(atm_put_volatility_1080d_short_term, 126), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 7
+},
+{
+"code": "signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), sector) + group_rank(ts_rank(gaussian_move_percent_365, 252), sector) - 1.0, 2.0)",
+"neut": "SECTOR",
+"decay": 8
+}
+]

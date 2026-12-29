@@ -1,0 +1,11 @@
+SIM 0mxlNemp SECTOR 7 1.48 1.11 0.1084 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_call_volatility_720d_long_term_2, 126), sector) - 1.0, 2.0)
+SIM 783Ava85 SECTOR 7 1.5 1.07 0.146 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_call_volatility_180d_medium_term_2, 126), sector) - 1.0, 2.0)
+SIM ZYg5d2Px SECTOR 7 1.46 1.08 0.1072 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_put_volatility_60d_medium_term_2, 126), sector) - 1.0, 2.0)
+SIM XgVrv2ma SECTOR 7 1.58 1.13 0.121 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(gaussian_move_percent_6, 126), sector) - 1.0, 2.0)
+SIM vRZqpe8w SECTOR 7 1.52 1.06 0.0938 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(gaussian_move_percent_9, 126), sector) - 1.0, 2.0)
+SIM 1YO9laez SECTOR 7 0.85 0.47 0.1248 7 ['LOW_SHARPE', 'LOW_FITNESS', 'IS_LADDER_SHARPE'] fail | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(downward_lognorm_move_percent_6, 126), sector) - 1.0, 2.0)
+SIM N1LwJg0E SECTOR 7 1.41 0.98 0.1415 7 [] fail | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), sector) + group_rank(ts_rank(atm_call_volatility_150d_short_term, 126), sector) - 1.0, 2.0)
+SIM qMO1YP1Z SECTOR 7 1.54 1.05 0.0885 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long, 126), sector) + group_rank(ts_rank(gaussian_move_percent_365, 126), sector) - 1.0, 2.0)
+SIM rK93NJ3j SECTOR 7 1.51 1.05 0.1486 7 [] PASS | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long, 126), sector) + group_rank(ts_rank(atm_put_volatility_1080d_short_term, 126), sector) - 1.0, 2.0)
+SIM YP8rE2ro SECTOR 8 1.33 0.9 0.0752 7 [] fail | signed_power(group_rank(ts_rank(actual_earnings_last_quarter_long_term, 252), sector) + group_rank(ts_rank(gaussian_move_percent_365, 252), sector) - 1.0, 2.0)
+401: token expired - stop and ask user for a fresh token

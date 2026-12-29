@@ -1,0 +1,11 @@
+SIM vRZqGOQr INDUSTRY 15 0.4 0.16 0.07 2 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(atm_call_volatility_1080d_long_term_2, 252), industry)
+SIM e7NpG6Xp INDUSTRY 15 0.76 0.37 0.1055 2 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(atm_put_volatility_1080d_short_term, 252), industry)
+SIM GrXazgZ3 INDUSTRY 12 -0.11 -0.04 0.0472 2 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | group_rank(atm_call_volatility_1080d_long_term_2 - atm_call_volatility_30d_medium_term_2, industry)
+SIM omRpGox6 INDUSTRY 12 0.17 0.03 0.1471 3 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | -group_rank(atm_put_volatility_30d_medium_term - atm_call_volatility_30d_medium_term_2, industry)
+SIM A1eWzQoE INDUSTRY 12 -0.18 -0.03 0.1881 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | -group_rank(ts_rank(atm_put_volatility_30d_medium_term - atm_call_volatility_30d_medium_term_2, 126), industry)
+SIM QPOJzv1M INDUSTRY 15 0.58 0.28 0.0823 5 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_rank(atm_call_volatility_720d_long_term_2, 252), industry) + group_rank(ts_rank(atm_put_volatility_1080d_short_term, 252), industry)
+SIM JjowzeVn INDUSTRY 12 -0.82 -0.31 0.2785 3 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | -group_rank(ts_delta(atm_put_volatility_30d_medium_term, 21), industry)
+SIM blJkz6Y6 INDUSTRY 12 0.05 0.0 0.1807 4 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | -group_rank(ts_rank(atm_put_volatility_60d_medium_term_2 / atm_call_volatility_180d_medium_term_2, 126), industry)
+SIM LLEjzMPv SUBINDUSTRY 15 -0.13 -0.04 0.047 2 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_SUB_UNIVERSE_SHARPE', 'LOW_2Y_SHARPE'] fail | group_rank(atm_call_volatility_1080d_long_term_2 - atm_call_volatility_30d_medium_term_2, subindustry)
+SIM gJXAGeJv INDUSTRY 12 0.51 0.2 0.1179 3 ['LOW_SHARPE', 'LOW_FITNESS', 'LOW_2Y_SHARPE'] fail | group_rank(ts_zscore(atm_call_volatility_1080d_long_term_2 - atm_call_volatility_30d_medium_term_2, 126), industry)
+DONE 10 sims 0 passed

@@ -1,0 +1,52 @@
+[
+{
+"code": "group_rank(ts_rank(ts_backfill(vec_avg(consensus_surprise_percentage_quarterly), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "-group_rank(ts_backfill(vec_avg(consensus_stddev_estimate_quarterly), 60) / close, industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(vec_avg(consensus_vs_actual_diff_quarterly), 60), 126), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "-group_rank(ts_backfill(vec_avg(consensus_high_estimate_quarterly), 60) - ts_backfill(vec_avg(consensus_low_estimate_quarterly), 60), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(vec_avg(consensus_mean_estimate_quarterly), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_delta(ts_backfill(vec_avg(consensus_mean_estimate_quarterly), 60), 63) / close, industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(vec_avg(consensus_surprise_percentage_quarterly), 60), 126), industry) + group_rank(ts_rank(actual_earnings_last_quarter_long_term, 126), industry)",
+"neut": "INDUSTRY",
+"decay": 10
+},
+{
+"code": "group_rank(ts_backfill(vec_avg(beat_precision_rate), 60), industry) + group_rank(ts_rank(ts_backfill(vec_avg(analyst_yoy_change_percent), 60), 252), industry)",
+"neut": "INDUSTRY",
+"decay": 12
+},
+{
+"code": "group_rank(ts_rank(ts_backfill(vec_avg(consensus_surprise_percentage_quarterly), 60), 126), subindustry)",
+"neut": "SUBINDUSTRY",
+"decay": 15
+},
+{
+"code": "group_rank(ts_delta(ts_backfill(vec_avg(consensus_mean_estimate_quarterly), 60), 126) / close, sector)",
+"neut": "SECTOR",
+"decay": 12
+}
+]

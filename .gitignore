@@ -1,0 +1,11 @@
+# Auth tokens & secrets (never commit)
+brain_token.txt
+*token*.txt
+.env
+*.pem
+*.key
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
